@@ -73,6 +73,9 @@ class About extends React.Component{
                     from <a href="https://github.com/caseOfCamel/uwaterloo-gpa-calculator">caseOfCamel/uwaterloo-gpa-calculator</a>.
                     Last updated {process.env.REACT_APP_UPDATED}.
                 </p>
+                <p className="source-link">
+                    <a href="https://www.armaansengupta.ca/">View my other projects</a>
+                </p>
             </section>
         )
     }
