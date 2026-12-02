@@ -74,6 +74,8 @@ class About extends React.Component{
                     Last updated {process.env.REACT_APP_UPDATED}.
                 </p>
                 <p className="source-link">
+                    Made by <a href="https://www.armaansengupta.ca/">Armaan Sengupta</a>
+                    {" · "}
                     <a href="https://www.armaansengupta.ca/">View my other projects</a>
                 </p>
             </section>
