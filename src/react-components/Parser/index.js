@@ -154,7 +154,7 @@ class Parser extends React.Component{
                             <div className="table-wrap">
                                 <table className="course-table">
                                     <thead>
-                                        <tr><th></th><th>Course</th><th>Units</th><th>Grade</th><th>GPA</th></tr>
+                                        <tr><th scope="col" aria-label="Count towards GPA"></th><th scope="col">Course</th><th scope="col">Units</th><th scope="col">Grade</th><th scope="col">GPA</th></tr>
                                     </thead>
                                     <tbody>
                                         {term.courses.map(course => {
@@ -216,6 +216,7 @@ class Parser extends React.Component{
                         className="text-area-transcript"
                         rows = "10"
                         placeholder = "Paste your transcript here"
+                        aria-label="Transcript text"
                         onChange={this.handleChange}
                     ></textarea>
                     <button className="btn-calculate" onClick={this.handleClick}>Calculate</button>

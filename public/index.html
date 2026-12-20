@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!-- REACT_APP_YEAR and REACT_APP_UPDATED are set at build time (see .env and the deploy workflow) -->
-    <title>UWaterloo GPA Calculator (%REACT_APP_YEAR%): OMSAS 4.0 GPA from your Quest Transcript PDF</title>
+    <title>UWaterloo GPA Calculator (%REACT_APP_YEAR%): 4.0 Scale from your Quest Transcript</title>
     <meta
       name="description"
-      content="Free University of Waterloo GPA calculator, updated for %REACT_APP_YEAR%. Drop in your Quest unofficial transcript PDF (copy-protected PDFs work) to get your cumulative GPA on the OMSAS 4.0 scale, your weighted average and a term-by-term breakdown. Runs entirely in your browser."
+      content="Free University of Waterloo GPA and grade calculator. Drop in your Quest transcript PDF to convert your percentage grades to the OMSAS 4.0 GPA scale, with your cumulative average and a term-by-term breakdown."
     />
     <meta name="keywords" content="UWaterloo GPA calculator, University of Waterloo GPA, Waterloo GPA %REACT_APP_YEAR%, OMSAS GPA calculator, 4.0 scale, Quest transcript, cumulative average" />
     <meta name="robots" content="index, follow" />
@@ -16,7 +16,7 @@
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="UWaterloo GPA Calculator" />
-    <meta property="og:title" content="UWaterloo GPA Calculator (%REACT_APP_YEAR%)" />
+    <meta property="og:title" content="UWaterloo GPA Calculator (%REACT_APP_YEAR%): 4.0 Scale from your Quest Transcript" />
     <meta property="og:description" content="Upload your Quest transcript PDF and get your cumulative GPA on the OMSAS 4.0 scale in seconds. Nothing leaves your browser." />
     <meta property="og:url" content="https://www.armaansengupta.ca/uwaterloo-gpa-calculator/" />
     <meta property="og:locale" content="en_CA" />
@@ -25,7 +25,7 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="UWaterloo GPA Calculator: your OMSAS 4.0 GPA from your Quest transcript, privately in your browser" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="UWaterloo GPA Calculator (%REACT_APP_YEAR%)" />
+    <meta name="twitter:title" content="UWaterloo GPA Calculator (%REACT_APP_YEAR%): 4.0 Scale from your Quest Transcript" />
     <meta name="twitter:description" content="Upload your Quest transcript PDF and get your cumulative GPA on the OMSAS 4.0 scale in seconds." />
     <meta name="twitter:image" content="https://www.armaansengupta.ca/uwaterloo-gpa-calculator/og.png" />
 
@@ -40,6 +40,9 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "UWaterloo GPA Calculator",
+        "alternateName": ["Waterloo GPA Calculator", "University of Waterloo GPA Calculator", "UWaterloo Grade Calculator"],
+        "inLanguage": "en-CA",
+        "author": { "@type": "Person", "name": "Armaan Sengupta", "url": "https://www.armaansengupta.ca/" },
         "url": "https://www.armaansengupta.ca/uwaterloo-gpa-calculator/",
         "description": "Calculates a University of Waterloo student's cumulative GPA on the OMSAS 4.0 scale from their Quest unofficial transcript PDF.",
         "applicationCategory": "EducationalApplication",
@@ -82,6 +85,16 @@
           }
         ]
       }
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6RHLJPBEQP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-6RHLJPBEQP');
     </script>
   </head>
   <body>

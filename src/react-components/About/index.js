@@ -50,7 +50,7 @@ class About extends React.Component{
                 <div className="table-wrap">
                     <table className="scale-table">
                         <caption>OMSAS conversion, Scale 3</caption>
-                        <thead><tr><th>Percentage</th><th>4.0 GPA</th></tr></thead>
+                        <thead><tr><th scope="col">Percentage</th><th scope="col">4.0 GPA</th></tr></thead>
                         <tbody>
                             {scaleRanges().map(row => (
                                 <tr key={row.range}><td>{row.range}</td><td>{row.gpa}</td></tr>
